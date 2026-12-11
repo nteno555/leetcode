@@ -1,5 +1,5 @@
 ## A Leetcode a day keeps the unemployment away.
 #### Current Tally: 
 Easy (13) 
-Medium (35) 
+Medium (42) 
 Hard (0) 
