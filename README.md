@@ -2,4 +2,4 @@
 #### Current Tally: 
 Easy (14) 
 Medium (44) 
-Hard (1) 
+Hard (3) 
