@@ -39,10 +39,11 @@ public:
             q.pop();
 
             for (Node* n: cur->neighbors) {
-                allNodes[cur->val]->neighbors.push_back(allNodes[n->val]);
+                int curNeighbor = n->val;
+                allNodes[cur->val]->neighbors.push_back(allNodes[curNeighbor]);
 
-                if (!visited[n->val]) {
-                    visited[n->val] = true;
+                if (!visited[curNeighbor]) {
+                    visited[curNeighbor] = true;
                     q.push(n);
                 }
             }
